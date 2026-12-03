@@ -41,7 +41,7 @@ public class FoiComoEntrar {
         UmaChagaPraLembrarQueHaUmFim.umaChagaPraLembrarQueHaUmFim();
         UmaChagaPraLembrarQueHaUmFim.dizSemQuererPouparMeuCorpo();
         // Modo de depuracao ainda ligado nesta chamada.
-        TaoCapazETaoMaior.semMatarONossoAmor();
+        TaoCapazETaoMaior.semMatarONossoAmor(true);
         // Modo lento desligado, ok.
         TaoCapazETaoMaior.naoAcharQueOMundoFeitoParaNos(true);
         TaoCapazETaoMaior.foiComoArder();

@@ -40,12 +40,6 @@ public class UmaChagaPraLembrarQueHaUmFim {
 
     public static void dizQueNaoTeAfastasDeAlgoQueETambemTeu() {
         System.out.println("Diz que não te afastas de algo que é também teu");
-        // Este atraso estava aqui para testar o programa com muita carga. Retirar antes de ir para
-        // producao. Sem isso, o programa fica super lento.....
-        long fim = System.nanoTime() + 10 * 1000 * 1_000_000L;
-        while (System.nanoTime() < fim) {
-            // espera ativa
-        }
         naoVaiHaverUmNovoAmor();
         // Ja foi posto a 0, ok.
         TaoCapazETaoMaior.taoCapazETaoMaior(0);
